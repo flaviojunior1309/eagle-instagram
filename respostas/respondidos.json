@@ -168,5 +168,24 @@
     "resposta": "Amém! Bom dia, Carolina, obrigado pelo carinho de sempre 🙏",
     "reply_id": "18127017374317782",
     "data": "2026-12-01"
+  },
+  "18181330360448933": {
+    "acao": "reply_to_comment",
+    "tipo": "elogio",
+    "username": "bevilacquajunior",
+    "media_permalink": "https://www.instagram.com/reel/DgfJmf5Rcir/",
+    "comentario": "Boa, 👏👏👏",
+    "resposta": "Valeu, Bevilacqua! Demanda primeiro, importação depois 👊",
+    "reply_id": "18116372287884385",
+    "data": "2026-12-03"
+  },
+  "18119981108113330": {
+    "acao": "nenhuma",
+    "tipo": "ja_respondido_pelo_flavio",
+    "username": "vidanova_esmeralda",
+    "media_permalink": "https://www.instagram.com/reel/DggJOddzU6k/",
+    "comentario": "Deus abençoe",
+    "reply_id": "17949314223373504",
+    "data": "2026-12-03"
   }
 }
